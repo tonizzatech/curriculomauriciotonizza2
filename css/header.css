@@ -1,0 +1,44 @@
+.header-logo {
+  font-size: 2rem; /* Tamanho da fonte do logo */
+  font-weight: bold; /* Deixa a fonte mais forte */
+  color: var( --cor-titulo-principal); /* Usa a cor principal do site */
+  text-decoration: none; /* Remove o sublinhado do link */
+}
+.header{
+    max-width: 1200px;
+    padding: 40px 20px ;
+    margin:0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header-menu{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+.header-menu a{
+    font-size: 1.125rem;
+    line-height: 1.3;
+    padding: 10px 20px;
+    text-decoration: none;
+    color: var(--cor-titulo-principal);
+    display: block;
+}
+.header-menu a:hover {
+  background: var(--cor-fundo-claro);
+}
+
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+  }
+  .header a {
+    background: var(--cor-fundo-claro);
+    border-radius: 4px;
+  }
+}
+

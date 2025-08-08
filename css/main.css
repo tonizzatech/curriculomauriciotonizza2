@@ -1,0 +1,71 @@
+.main{
+    max-width: 1200px;
+    padding: 40px 20px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 4fr 8fr;
+    gap: 100px;
+    align-items: center;
+}
+.main h1{
+    color: var( --cor-titulo-principal);
+    font-size: 4.5rem;
+    line-height: 1.11;
+    margin-bottom: 30px;
+    position: relative;
+}
+
+.main h1::before,
+.main h1::after {
+  content: "";
+  display: block;
+  width: 100px; /* Diminuindo a largura */
+  height: 20px; /* Diminuindo a altura */
+  background: var(--gradiente-detalhe);
+  position: absolute;
+  z-index:-1;
+  opacity: 0.5; /* Ajustando a opacidade para um visual mais leve */
+}
+
+/* Posição e rotação da primeira barra */
+main h1::before {
+  top: 20px;
+  left: -35px;
+  transform: rotate(-38deg); /* Reduzindo a rotação */
+}
+
+/* Posição e rotação da segunda barra (para dar profundidade) */
+.main h1::after {
+    top: 49px;
+    left: -40px;
+    transform: rotate(-38deg); /* Reduzindo a rotação e ajustando a direção */
+    opacity: 0.3; /* Diferenciando mais a opacidade */
+}
+.main p{
+    font-size: 1.5rem;
+    color: var(--cor-texto-secundario);
+}
+
+@media (max-width: 800px) {
+  .main {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+  .main h1 {
+    font-size: 2rem;
+  }
+  .main h1::before{
+    width: 40px;
+    height: 10px;
+    left: -20px;
+  }
+}
+
+@media (max-width: 400px) {
+  .main {
+    grid-template-columns: 1fr;
+  }
+  .main img{
+    display: none;
+  }
+}

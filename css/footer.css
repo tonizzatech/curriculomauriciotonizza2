@@ -1,0 +1,84 @@
+.footer {
+  background: var(--cor-fundo-escuro-secundario);
+}
+
+.footer-container {
+  max-width: 1200px;
+  padding: 120px 20px 60px 20px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: start; /* Mudei para 'start' para alinhar o conteúdo no topo das colunas */
+}
+
+.footer-texto {
+  font-size: 1.5rem;
+  line-height: 1.33;
+  color: var(--cor-texto-escuro-principal);
+}
+
+.footer-contato li {
+  font-weight: bold;
+  font-size: 2.25rem;
+  line-height: 1.1;
+  color: var(--cor-texto-escuro-principal);
+  margin-bottom: 30px;
+}
+
+.footer-contato li a {
+  color: var(--cor-texto-escuro-principal);
+  text-decoration: none; /* Adicionado para garantir que não haja sublinhado */
+}
+
+/* Adicionando um :hover para consistência */
+.footer-contato li a:hover {
+  color: #cccccc;
+}
+
+.footer-redes {
+  display: flex;
+  gap: 20px;
+  /* MUDANÇA AQUI:
+    A margem fixa foi removida. O alinhamento agora é controlado pelo grid no HTML.
+  */
+}
+
+.footer-redes a:hover {
+  background-color: #333333;
+}
+
+/* As regras para as imagens e o efeito de hover continuam as mesmas e estão ótimas */
+.footer-redes img {
+  width: 40px; /* Sugestão: Reduzi o tamanho para algo mais comum em rodapés */
+  height: 40px;
+  display: block;
+  filter: grayscale(100%) brightness(0.7);
+  transition: filter 0.3s ease;
+}
+
+.footer-redes a:hover img {
+  filter: grayscale(0%) brightness(1);
+}
+
+.footer-copy {
+  /* MUDANÇA AQUI:
+    Esta regra faz o texto de copyright ocupar as duas colunas do grid,
+    posicionando-o corretamente na parte de baixo.
+  */
+  grid-column: 1 / -1;
+  font-size: 1.125rem;
+  color: var(--cor-texto-escuro-terciario);
+  margin-top: 40px; /* Adiciona um espaço acima do copyright */
+}
+
+/* Não se esqueça das regras de responsividade */
+@media (max-width: 800px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .footer-contato li {
+    font-size: 1.5rem;
+  }
+}

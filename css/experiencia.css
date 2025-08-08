@@ -1,0 +1,101 @@
+.experiencia{
+    max-width: 1200px;
+    padding: 40px 20px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 100px;
+}
+.experiencia .subtitulo{
+    color: var(--cor-detalhe-claro);
+}
+.experiencia-texto{
+    font-size: 1.5rem;
+    line-height: 1.33;
+    max-width: 47ch;
+    margin-bottom: 60px;
+    color: var(--cor-texto-secundario);
+}
+.experiencia-texto strong{
+    color: var(--cor-texto-principal);
+}
+.projeto{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 20px;
+    padding: 20px;
+    background: var(--cor-fundo-claro);
+    margin-bottom: 20px;
+    border-radius: 5px;
+    position: relative;
+}
+.projeto::before{
+    content: '';
+    display: block;
+    width: 5px;
+    height: 20px;
+    background: var(--gradiente-detalhe);
+    position: absolute;
+    top: 20px;
+    left: -4px;
+}
+.projeto-ano{
+    position: absolute;
+    top: 22px;
+    left: -100px;
+    text-align: right;
+    width: 80px;
+    color: var(--cor-texto-terciario);
+    font-size: .875rem;
+}
+.projeto-titulo{
+    font-size: 1.125rem;
+    line-height: 1.1;
+    font-weight: bold;
+}
+.projeto-texto{
+    font-size: .875rem;
+    line-height: 1.4;
+    color: var(--cor-texto-terciario);
+}
+.projeto-texto strong{
+    color: var(--cor-texto-principal);
+}
+.projeto-habilidades{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-content: start;
+}
+.projeto-habilidades li{
+    font-size: .875rem;
+    line-height: 1.4;
+    border-radius: 5px;
+    background: var(--cor-detalhe-claro);
+    padding: 5px 10px;
+    font-weight: bold;
+}
+@media(max-width:800px){
+    .experiencia{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    .experiencia .subtitulo{
+        color: var(--cor-texto-principal);
+    }
+    .experiencia-texto{
+        font-size: 1.25rem;
+    }
+    .projeto-ano{
+        position: initial;
+        order: 1;
+        width: 40px;
+        text-align: left;
+    }
+}
+@media (max-width:400px){
+    .projeto{
+        grid-template-columns: 1fr;
+    }
+}
+
